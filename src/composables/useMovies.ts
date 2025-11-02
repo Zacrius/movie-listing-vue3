@@ -1,5 +1,6 @@
 import { ref } from "vue";
 import type { Movie, MovieApiResponse } from "@/types/movie";
+import { fetchMoviesFromApi } from "@/utils/movieApi";
 
 export function useMovies() {
   const movies = ref<Movie[]>([]);
@@ -13,12 +14,7 @@ export function useMovies() {
       loading.value = true;
       error.value = null;
 
-      const response = await fetch(
-        `https://jsonmock.hackerrank.com/api/movies/search/?Title=${title}&page=${page}`
-      );
-
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
-      const data: MovieApiResponse = await response.json();
+      const data: MovieApiResponse = await fetchMoviesFromApi(title, page);
 
       movies.value = data.data;
       currentPage.value = data.page;
