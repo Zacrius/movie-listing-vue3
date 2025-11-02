@@ -1,5 +1,45 @@
-# Vue 3 + TypeScript + Vite
+# 🎬 Movie Listing App (Vue 3 + TypeScript)
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+A simple movie listing application built with Vue 3 Composition API and TypeScript.  
+It allows users to search movies by title, view details, and mark favourites — with persistence using browser storage.
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+---
+
+## 🚀 Features
+
+- Vue 3 Composition API + TypeScript
+- SCSS styling
+- Search movies via public API (`https://jsonmock.hackerrank.com/api/movies`)
+- Add / remove favourites (stored in `localStorage`)
+- Fully componentized (`MovieTable`, `SearchBar`, etc.)
+- Unit-tested with **Vitest**, **@vue/test-utils**, and **jsdom**
+
+---
+
+## 🧩 Tech Stack
+
+| Purpose  | Library                          |
+| -------- | -------------------------------- |
+| Frontend | Vue 3 + Vite + TypeScript        |
+| Styling  | SCSS                             |
+| Testing  | Vitest + @vue/test-utils + jsdom |
+| Hosting  | Firebase (Deploy section below)  |
+
+---
+
+## 🧪 Tests
+
+To run tests locally:
+
+```bash
+npm install
+npm run test
+```
+
+## Local Setup
+
+git clone https://github.com/Zacrius/movie-listing-vue3.git
+cd movie-listing-vue3
+npm install
+npm run dev
+Then open http://localhost:5173 in your browser.
