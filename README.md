@@ -38,8 +38,18 @@ npm run test
 
 ## Local Setup
 
+```bash
 git clone https://github.com/Zacrius/movie-listing-vue3.git
 cd movie-listing-vue3
 npm install
 npm run dev
 Then open http://localhost:5173 in your browser.
+```
+
+## Deployment
+
+```bash
+npm run build
+firebase deploy
+https://movie-listing-vue3.web.app/
+```
